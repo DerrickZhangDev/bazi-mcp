@@ -1,0 +1,159 @@
+{
+  "sourceRepository": "DerrickZhangDev/bazi-blueprint",
+  "sourceCommit": "9c713e30411d736f9c73d42b0b868b039cf77aba",
+  "sourceOssRepository": "DerrickZhangDev/bazi-solar-time",
+  "vendorSha256Registered": "9750324bfe1aa63c146f8c72b1143df924466c11c8a5277d7d9225c541a18aaa",
+  "files": [
+    {
+      "file": "engine/annual-pillars.ts",
+      "source": "src/engine/annual-pillars.ts",
+      "sha256": "8d80b142eb1ff596a76c55358885476c7ba1c03c3833e7d84cc55b471106975e",
+      "bytes": 2507
+    },
+    {
+      "file": "engine/chart.ts",
+      "source": "src/engine/chart.ts",
+      "sha256": "6ec50977c38b1cac10a79d4a10627e55d78826aee2a5dfe646e1cba249aff895",
+      "bytes": 12767
+    },
+    {
+      "file": "engine/constants.ts",
+      "source": "src/engine/constants.ts",
+      "sha256": "8d17e4486173263f35236db787c87f44ae133cddbeade644cbdcbaeb588a3a2a",
+      "bytes": 7927
+    },
+    {
+      "file": "engine/index.ts",
+      "source": "src/engine/index.ts",
+      "sha256": "c085d13782d472900c60705b3a16e755b71a34d26ba5fb559b23ded51023657b",
+      "bytes": 1473
+    },
+    {
+      "file": "engine/interactions.ts",
+      "source": "src/engine/interactions.ts",
+      "sha256": "44a03243deff150a365668ab8b3b3f40b913b733dd61fac41c33c77b2115d277",
+      "bytes": 11147
+    },
+    {
+      "file": "engine/luck-pillars.ts",
+      "source": "src/engine/luck-pillars.ts",
+      "sha256": "f3069c49acb6f24eef134928ce3972ab6a8c8343856af2f77438989ead8c4025",
+      "bytes": 8917
+    },
+    {
+      "file": "engine/ruleset.ts",
+      "source": "src/engine/ruleset.ts",
+      "sha256": "6ca2890783820227997f0995cd99de15c42c6dbba371f815d66f4b894fa60a06",
+      "bytes": 3912
+    },
+    {
+      "file": "engine/selftest-cases.ts",
+      "source": "src/engine/selftest-cases.ts",
+      "sha256": "e31dbec552d0153b52518a2d0a964a3fd99df633441134ca6b63e0fc3a7336ce",
+      "bytes": 1493
+    },
+    {
+      "file": "engine/solar-time.ts",
+      "source": "src/engine/solar-time.ts",
+      "sha256": "43ebaacea4df14e5b1eed186c0f4b46b1867f38f0e1eea4f12c8609b022574a8",
+      "bytes": 8259
+    },
+    {
+      "file": "engine/synastry.ts",
+      "source": "src/engine/synastry.ts",
+      "sha256": "9001f202f9e84f799a0c0fa87fe897342f70921b4712ae9b2c785f931c2cc68f",
+      "bytes": 12478
+    },
+    {
+      "file": "engine/types.ts",
+      "source": "src/engine/types.ts",
+      "sha256": "f45f371f598a1142ea350b174073fb57b6eede60bf8ae2880a92c589c5aaa191",
+      "bytes": 5761
+    },
+    {
+      "file": "engine/version.ts",
+      "source": "src/engine/version.ts",
+      "sha256": "cc82dd1f1abfdeb1b4bb32a4028e76c7cd9a35a137b1866a1ffcc85270060fb8",
+      "bytes": 1739
+    },
+    {
+      "file": "engine/zodiac-pairing.ts",
+      "source": "src/engine/zodiac-pairing.ts",
+      "sha256": "5f7dee2a8d006024369d13c96e13719c41f2a531ce0a1843169be39d4dec0cc8",
+      "bytes": 12500
+    },
+    {
+      "file": "vendor/lunar-javascript/lunar.js",
+      "source": "src/vendor/lunar-javascript/lunar.js",
+      "sha256": "9750324bfe1aa63c146f8c72b1143df924466c11c8a5277d7d9225c541a18aaa",
+      "bytes": 435942
+    },
+    {
+      "file": "vendor/lunar-javascript/lunar.d.ts",
+      "source": "src/vendor/lunar-javascript/lunar.d.ts",
+      "sha256": "f8d0d19875692be8e4c4bbdd9a2da87ca40f7454aa2e4f1b4d54647ad6738a15",
+      "bytes": 4042
+    },
+    {
+      "file": "vendor/lunar-javascript/LICENSE",
+      "source": "src/vendor/lunar-javascript/LICENSE",
+      "sha256": "d9210caf1844dcf410095cea464b79800aad30dbd49df092076b9f0ddc015404",
+      "bytes": 1061
+    },
+    {
+      "file": "data/dst-impact.json",
+      "source": "src/content/data/dst-impact.json",
+      "sha256": "57933d480ae6efa0e45b269fa7bc3540a1f4b5b287b3bcb0d20086ef30227e3f",
+      "bytes": 16134
+    },
+    {
+      "file": "data/lichun-vs-lunar-new-year-1901-2099.json",
+      "source": "src/content/data/lichun-vs-lunar-new-year-1901-2099.json",
+      "sha256": "aa568017d6866167aa371fe6f25a4d5886d8bea139d840b83db0a4d95f5f7771",
+      "bytes": 56753
+    },
+    {
+      "file": "test/engine-selftest.mts",
+      "source": "src/engine/__tests__/selftest.mts",
+      "sha256": "5fc734c034b5354ab1555d1e3801bd0b21f67b9e5bc477ed5de162a22f80dfc9",
+      "bytes": 59451,
+      "importPathsRewritten": 12
+    },
+    {
+      "file": "test/fixtures/day-master-spokes.ts",
+      "source": "src/features/concept-tools/day-master-spokes.ts",
+      "sha256": "e6fbee3dc9a096c2ac2a2185fa6f5aad7454487d06acd11ce98955c11dc2cb17",
+      "bytes": 42340
+    },
+    {
+      "file": "test/fixtures/content.ts",
+      "source": "src/features/concept-tools/content.ts",
+      "sha256": "72e4cd1faa2042ae9d28eb5c2bafcfebc9816d8fd16e5f562f877f61b8dd9c87",
+      "bytes": 16096
+    },
+    {
+      "file": "lib/true-solar-time.js",
+      "source": "../bazi-solar-time/src/true-solar-time.js",
+      "sha256": "b640aa4f5c104db132d888bf49e4070d8742449d3f5b31cc1f1ce702081a01c6",
+      "bytes": 7368
+    },
+    {
+      "file": "lib/true-solar-time.d.ts",
+      "source": "../bazi-solar-time/src/true-solar-time.d.ts",
+      "sha256": "1bdadab1d2a0a2db605cb1043d086e721e739e4ee688d3598edd0f29d20070a2",
+      "bytes": 1644
+    },
+    {
+      "file": "test/vectors.json",
+      "source": "../bazi-solar-time/test-vectors.json",
+      "sha256": "93da34791c8cff37c30d9a0ec8e1b61866ea32ab6fa667cad66a27575d248ffe",
+      "bytes": 9600
+    },
+    {
+      "file": "vendor/lunar-javascript/package.json",
+      "source": "generated: CommonJS boundary marker for UMD lunar.js",
+      "sha256": "e78adbbbe5741f27e8d900be349911234c1ae45c20a3f2fa293e2c8e5abf3c31",
+      "bytes": 21
+    }
+  ]
+}

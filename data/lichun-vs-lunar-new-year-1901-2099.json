@@ -1,0 +1,2032 @@
+{
+  "$schema": "https://bazipattern.com/data/schema/lichun-vs-lunar-new-year.v1.json",
+  "dataset": "Lichun vs Lunar New Year boundary, 1901–2099",
+  "description": "For every year in the range, the astronomical instant of 立春 (Start of Spring) and the civil date of Lunar New Year (农历正月初一), the interval between them, and the year pillar each convention assigns to a birth inside that interval.",
+  "source": "https://bazipattern.com/boundaries",
+  "license": "CC BY 4.0 — reuse with attribution and a link to the source URL above",
+  "engine": {
+    "name": "bazipattern",
+    "version": "1.1.0",
+    "ruleSet": "bp.lichun.midnight.nightzi.v1"
+  },
+  "convention": {
+    "lichun": "Astronomical instant, rendered in UTC+08:00, resolved to the minute.",
+    "lunarNewYear": "Civil date of 农历正月初一; the boundary is the start of that date, not an instant.",
+    "gapHours": "Lunar New Year 00:00 minus the 立春 instant. Positive = 立春 comes first.",
+    "yearPillar": "Both pillarUnderLichun and pillarUnderNewYear describe the same birth instant, taken inside the window; they always differ by one pillar.",
+    "pillarUnderLichun": "Year pillar under a 立春 boundary — the convention this site applies.",
+    "pillarUnderNewYear": "Year pillar under a Lunar New Year boundary, as used by most consumer astrology sites.",
+    "stemPolarityFlips": "Whether the year stem changes between yin and yang across the two conventions. When true, the luck pillars run in opposite directions."
+  },
+  "summary": {
+    "years": 199,
+    "lichunFirst": 102,
+    "newYearFirst": 97,
+    "sameCalendarDay": [
+      1905,
+      1924,
+      1943,
+      1992,
+      2038,
+      2087
+    ],
+    "shortestWindowHours": 0.67,
+    "shortestWindowYear": 1943,
+    "longestWindowDays": 15.78,
+    "longestWindowYear": 1985,
+    "windowSharePercent": 2.03,
+    "stemPolarityFlips": 199
+  },
+  "years": [
+    {
+      "year": 1901,
+      "lichun": "1901-02-04T19:39:00+08:00",
+      "lunarNewYear": "1901-02-19",
+      "gapHours": 340.35,
+      "first": "lichun",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1902,
+      "lichun": "1902-02-05T01:38:00+08:00",
+      "lunarNewYear": "1902-02-08",
+      "gapHours": 70.367,
+      "first": "lichun",
+      "pillarUnderLichun": "壬寅",
+      "pillarUnderNewYear": "辛丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1903,
+      "lichun": "1903-02-05T07:31:00+08:00",
+      "lunarNewYear": "1903-01-29",
+      "gapHours": -175.517,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬寅",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1904,
+      "lichun": "1904-02-05T13:24:00+08:00",
+      "lunarNewYear": "1904-02-16",
+      "gapHours": 250.6,
+      "first": "lichun",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1905,
+      "lichun": "1905-02-04T19:15:00+08:00",
+      "lunarNewYear": "1905-02-04",
+      "gapHours": -19.25,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1906,
+      "lichun": "1906-02-05T01:03:00+08:00",
+      "lunarNewYear": "1906-01-25",
+      "gapHours": -265.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙巳",
+      "pillarUnderNewYear": "丙午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1907,
+      "lichun": "1907-02-05T06:58:00+08:00",
+      "lunarNewYear": "1907-02-13",
+      "gapHours": 185.033,
+      "first": "lichun",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "丙午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1908,
+      "lichun": "1908-02-05T12:47:00+08:00",
+      "lunarNewYear": "1908-02-02",
+      "gapHours": -84.783,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1909,
+      "lichun": "1909-02-04T18:32:00+08:00",
+      "lunarNewYear": "1909-01-22",
+      "gapHours": -330.533,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊申",
+      "pillarUnderNewYear": "己酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1910,
+      "lichun": "1910-02-05T00:27:00+08:00",
+      "lunarNewYear": "1910-02-10",
+      "gapHours": 119.55,
+      "first": "lichun",
+      "pillarUnderLichun": "庚戌",
+      "pillarUnderNewYear": "己酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1911,
+      "lichun": "1911-02-05T06:10:00+08:00",
+      "lunarNewYear": "1911-01-30",
+      "gapHours": -150.167,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚戌",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1912,
+      "lichun": "1912-02-05T11:53:00+08:00",
+      "lunarNewYear": "1912-02-18",
+      "gapHours": 300.117,
+      "first": "lichun",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1913,
+      "lichun": "1913-02-04T17:42:00+08:00",
+      "lunarNewYear": "1913-02-06",
+      "gapHours": 30.3,
+      "first": "lichun",
+      "pillarUnderLichun": "癸丑",
+      "pillarUnderNewYear": "壬子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1914,
+      "lichun": "1914-02-04T23:29:00+08:00",
+      "lunarNewYear": "1914-01-26",
+      "gapHours": -239.483,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸丑",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1915,
+      "lichun": "1915-02-05T05:25:00+08:00",
+      "lunarNewYear": "1915-02-14",
+      "gapHours": 210.583,
+      "first": "lichun",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1916,
+      "lichun": "1916-02-05T11:13:00+08:00",
+      "lunarNewYear": "1916-02-03",
+      "gapHours": -59.217,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1917,
+      "lichun": "1917-02-04T16:57:00+08:00",
+      "lunarNewYear": "1917-01-23",
+      "gapHours": -304.95,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙辰",
+      "pillarUnderNewYear": "丁巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1918,
+      "lichun": "1918-02-04T22:53:00+08:00",
+      "lunarNewYear": "1918-02-11",
+      "gapHours": 145.117,
+      "first": "lichun",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "丁巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1919,
+      "lichun": "1919-02-05T04:39:00+08:00",
+      "lunarNewYear": "1919-02-01",
+      "gapHours": -100.65,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1920,
+      "lichun": "1920-02-05T10:26:00+08:00",
+      "lunarNewYear": "1920-02-20",
+      "gapHours": 349.567,
+      "first": "lichun",
+      "pillarUnderLichun": "庚申",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1921,
+      "lichun": "1921-02-04T16:20:00+08:00",
+      "lunarNewYear": "1921-02-08",
+      "gapHours": 79.667,
+      "first": "lichun",
+      "pillarUnderLichun": "辛酉",
+      "pillarUnderNewYear": "庚申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1922,
+      "lichun": "1922-02-04T22:06:00+08:00",
+      "lunarNewYear": "1922-01-28",
+      "gapHours": -190.1,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛酉",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1923,
+      "lichun": "1923-02-05T04:00:00+08:00",
+      "lunarNewYear": "1923-02-16",
+      "gapHours": 260,
+      "first": "lichun",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1924,
+      "lichun": "1924-02-05T09:49:00+08:00",
+      "lunarNewYear": "1924-02-05",
+      "gapHours": -9.817,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "甲子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1925,
+      "lichun": "1925-02-04T15:36:00+08:00",
+      "lunarNewYear": "1925-01-24",
+      "gapHours": -279.6,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲子",
+      "pillarUnderNewYear": "乙丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1926,
+      "lichun": "1926-02-04T21:38:00+08:00",
+      "lunarNewYear": "1926-02-13",
+      "gapHours": 194.367,
+      "first": "lichun",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "乙丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1927,
+      "lichun": "1927-02-05T03:30:00+08:00",
+      "lunarNewYear": "1927-02-02",
+      "gapHours": -75.5,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "丁卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1928,
+      "lichun": "1928-02-05T09:16:00+08:00",
+      "lunarNewYear": "1928-01-23",
+      "gapHours": -321.267,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁卯",
+      "pillarUnderNewYear": "戊辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1929,
+      "lichun": "1929-02-04T15:08:00+08:00",
+      "lunarNewYear": "1929-02-10",
+      "gapHours": 128.867,
+      "first": "lichun",
+      "pillarUnderLichun": "己巳",
+      "pillarUnderNewYear": "戊辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1930,
+      "lichun": "1930-02-04T20:51:00+08:00",
+      "lunarNewYear": "1930-01-30",
+      "gapHours": -140.85,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己巳",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1931,
+      "lichun": "1931-02-05T02:40:00+08:00",
+      "lunarNewYear": "1931-02-17",
+      "gapHours": 285.333,
+      "first": "lichun",
+      "pillarUnderLichun": "辛未",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1932,
+      "lichun": "1932-02-05T08:29:00+08:00",
+      "lunarNewYear": "1932-02-06",
+      "gapHours": 15.517,
+      "first": "lichun",
+      "pillarUnderLichun": "壬申",
+      "pillarUnderNewYear": "辛未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1933,
+      "lichun": "1933-02-04T14:09:00+08:00",
+      "lunarNewYear": "1933-01-26",
+      "gapHours": -230.15,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬申",
+      "pillarUnderNewYear": "癸酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1934,
+      "lichun": "1934-02-04T20:03:00+08:00",
+      "lunarNewYear": "1934-02-14",
+      "gapHours": 219.95,
+      "first": "lichun",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "癸酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1935,
+      "lichun": "1935-02-05T01:48:00+08:00",
+      "lunarNewYear": "1935-02-04",
+      "gapHours": -25.8,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "乙亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1936,
+      "lichun": "1936-02-05T07:29:00+08:00",
+      "lunarNewYear": "1936-01-24",
+      "gapHours": -295.483,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙亥",
+      "pillarUnderNewYear": "丙子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1937,
+      "lichun": "1937-02-04T13:25:00+08:00",
+      "lunarNewYear": "1937-02-11",
+      "gapHours": 154.583,
+      "first": "lichun",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "丙子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1938,
+      "lichun": "1938-02-04T19:14:00+08:00",
+      "lunarNewYear": "1938-01-31",
+      "gapHours": -115.233,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1939,
+      "lichun": "1939-02-05T01:10:00+08:00",
+      "lunarNewYear": "1939-02-19",
+      "gapHours": 334.833,
+      "first": "lichun",
+      "pillarUnderLichun": "己卯",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1940,
+      "lichun": "1940-02-05T07:07:00+08:00",
+      "lunarNewYear": "1940-02-08",
+      "gapHours": 64.883,
+      "first": "lichun",
+      "pillarUnderLichun": "庚辰",
+      "pillarUnderNewYear": "己卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1941,
+      "lichun": "1941-02-04T12:49:00+08:00",
+      "lunarNewYear": "1941-01-27",
+      "gapHours": -204.817,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚辰",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1942,
+      "lichun": "1942-02-04T18:48:00+08:00",
+      "lunarNewYear": "1942-02-15",
+      "gapHours": 245.2,
+      "first": "lichun",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1943,
+      "lichun": "1943-02-05T00:40:00+08:00",
+      "lunarNewYear": "1943-02-05",
+      "gapHours": -0.667,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "癸未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1944,
+      "lichun": "1944-02-05T06:22:00+08:00",
+      "lunarNewYear": "1944-01-25",
+      "gapHours": -270.367,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸未",
+      "pillarUnderNewYear": "甲申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1945,
+      "lichun": "1945-02-04T12:19:00+08:00",
+      "lunarNewYear": "1945-02-13",
+      "gapHours": 203.683,
+      "first": "lichun",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "甲申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1946,
+      "lichun": "1946-02-04T18:03:00+08:00",
+      "lunarNewYear": "1946-02-02",
+      "gapHours": -66.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "丙戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1947,
+      "lichun": "1947-02-04T23:50:00+08:00",
+      "lunarNewYear": "1947-01-22",
+      "gapHours": -335.833,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙戌",
+      "pillarUnderNewYear": "丁亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1948,
+      "lichun": "1948-02-05T05:42:00+08:00",
+      "lunarNewYear": "1948-02-10",
+      "gapHours": 114.3,
+      "first": "lichun",
+      "pillarUnderLichun": "戊子",
+      "pillarUnderNewYear": "丁亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1949,
+      "lichun": "1949-02-04T11:22:00+08:00",
+      "lunarNewYear": "1949-01-29",
+      "gapHours": -155.367,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊子",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1950,
+      "lichun": "1950-02-04T17:20:00+08:00",
+      "lunarNewYear": "1950-02-17",
+      "gapHours": 294.667,
+      "first": "lichun",
+      "pillarUnderLichun": "庚寅",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1951,
+      "lichun": "1951-02-04T23:13:00+08:00",
+      "lunarNewYear": "1951-02-06",
+      "gapHours": 24.783,
+      "first": "lichun",
+      "pillarUnderLichun": "辛卯",
+      "pillarUnderNewYear": "庚寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1952,
+      "lichun": "1952-02-05T04:52:00+08:00",
+      "lunarNewYear": "1952-01-27",
+      "gapHours": -220.867,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛卯",
+      "pillarUnderNewYear": "壬辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1953,
+      "lichun": "1953-02-04T10:45:00+08:00",
+      "lunarNewYear": "1953-02-14",
+      "gapHours": 229.25,
+      "first": "lichun",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "壬辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1954,
+      "lichun": "1954-02-04T16:30:00+08:00",
+      "lunarNewYear": "1954-02-03",
+      "gapHours": -40.5,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "甲午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1955,
+      "lichun": "1955-02-04T22:17:00+08:00",
+      "lunarNewYear": "1955-01-24",
+      "gapHours": -286.283,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲午",
+      "pillarUnderNewYear": "乙未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1956,
+      "lichun": "1956-02-05T04:11:00+08:00",
+      "lunarNewYear": "1956-02-12",
+      "gapHours": 163.817,
+      "first": "lichun",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "乙未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1957,
+      "lichun": "1957-02-04T09:54:00+08:00",
+      "lunarNewYear": "1957-01-31",
+      "gapHours": -105.9,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1958,
+      "lichun": "1958-02-04T15:49:00+08:00",
+      "lunarNewYear": "1958-02-18",
+      "gapHours": 320.183,
+      "first": "lichun",
+      "pillarUnderLichun": "戊戌",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1959,
+      "lichun": "1959-02-04T21:42:00+08:00",
+      "lunarNewYear": "1959-02-08",
+      "gapHours": 74.3,
+      "first": "lichun",
+      "pillarUnderLichun": "己亥",
+      "pillarUnderNewYear": "戊戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1960,
+      "lichun": "1960-02-05T03:23:00+08:00",
+      "lunarNewYear": "1960-01-28",
+      "gapHours": -195.383,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己亥",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1961,
+      "lichun": "1961-02-04T09:22:00+08:00",
+      "lunarNewYear": "1961-02-15",
+      "gapHours": 254.633,
+      "first": "lichun",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1962,
+      "lichun": "1962-02-04T15:17:00+08:00",
+      "lunarNewYear": "1962-02-05",
+      "gapHours": 8.717,
+      "first": "lichun",
+      "pillarUnderLichun": "壬寅",
+      "pillarUnderNewYear": "辛丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1963,
+      "lichun": "1963-02-04T21:07:00+08:00",
+      "lunarNewYear": "1963-01-25",
+      "gapHours": -261.117,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬寅",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1964,
+      "lichun": "1964-02-05T03:04:00+08:00",
+      "lunarNewYear": "1964-02-13",
+      "gapHours": 188.933,
+      "first": "lichun",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1965,
+      "lichun": "1965-02-04T08:46:00+08:00",
+      "lunarNewYear": "1965-02-02",
+      "gapHours": -56.767,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1966,
+      "lichun": "1966-02-04T14:37:00+08:00",
+      "lunarNewYear": "1966-01-21",
+      "gapHours": -350.617,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙巳",
+      "pillarUnderNewYear": "丙午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1967,
+      "lichun": "1967-02-04T20:30:00+08:00",
+      "lunarNewYear": "1967-02-09",
+      "gapHours": 99.5,
+      "first": "lichun",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "丙午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1968,
+      "lichun": "1968-02-05T02:07:00+08:00",
+      "lunarNewYear": "1968-01-30",
+      "gapHours": -146.117,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1969,
+      "lichun": "1969-02-04T07:58:00+08:00",
+      "lunarNewYear": "1969-02-17",
+      "gapHours": 304.033,
+      "first": "lichun",
+      "pillarUnderLichun": "己酉",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1970,
+      "lichun": "1970-02-04T13:45:00+08:00",
+      "lunarNewYear": "1970-02-06",
+      "gapHours": 34.25,
+      "first": "lichun",
+      "pillarUnderLichun": "庚戌",
+      "pillarUnderNewYear": "己酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1971,
+      "lichun": "1971-02-04T19:25:00+08:00",
+      "lunarNewYear": "1971-01-27",
+      "gapHours": -211.417,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚戌",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1972,
+      "lichun": "1972-02-05T01:20:00+08:00",
+      "lunarNewYear": "1972-02-15",
+      "gapHours": 238.667,
+      "first": "lichun",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1973,
+      "lichun": "1973-02-04T07:04:00+08:00",
+      "lunarNewYear": "1973-02-03",
+      "gapHours": -31.067,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "癸丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1974,
+      "lichun": "1974-02-04T13:00:00+08:00",
+      "lunarNewYear": "1974-01-23",
+      "gapHours": -301,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸丑",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1975,
+      "lichun": "1975-02-04T18:59:00+08:00",
+      "lunarNewYear": "1975-02-11",
+      "gapHours": 149.017,
+      "first": "lichun",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1976,
+      "lichun": "1976-02-05T00:39:00+08:00",
+      "lunarNewYear": "1976-01-31",
+      "gapHours": -120.65,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1977,
+      "lichun": "1977-02-04T06:33:00+08:00",
+      "lunarNewYear": "1977-02-18",
+      "gapHours": 329.45,
+      "first": "lichun",
+      "pillarUnderLichun": "丁巳",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1978,
+      "lichun": "1978-02-04T12:26:00+08:00",
+      "lunarNewYear": "1978-02-07",
+      "gapHours": 59.567,
+      "first": "lichun",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "丁巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1979,
+      "lichun": "1979-02-04T18:12:00+08:00",
+      "lunarNewYear": "1979-01-28",
+      "gapHours": -186.2,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1980,
+      "lichun": "1980-02-05T00:09:00+08:00",
+      "lunarNewYear": "1980-02-16",
+      "gapHours": 263.85,
+      "first": "lichun",
+      "pillarUnderLichun": "庚申",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1981,
+      "lichun": "1981-02-04T05:55:00+08:00",
+      "lunarNewYear": "1981-02-05",
+      "gapHours": 18.083,
+      "first": "lichun",
+      "pillarUnderLichun": "辛酉",
+      "pillarUnderNewYear": "庚申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1982,
+      "lichun": "1982-02-04T11:45:00+08:00",
+      "lunarNewYear": "1982-01-25",
+      "gapHours": -251.75,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛酉",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1983,
+      "lichun": "1983-02-04T17:39:00+08:00",
+      "lunarNewYear": "1983-02-13",
+      "gapHours": 198.35,
+      "first": "lichun",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1984,
+      "lichun": "1984-02-04T23:18:00+08:00",
+      "lunarNewYear": "1984-02-02",
+      "gapHours": -71.3,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "甲子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1985,
+      "lichun": "1985-02-04T05:11:00+08:00",
+      "lunarNewYear": "1985-02-20",
+      "gapHours": 378.817,
+      "first": "lichun",
+      "pillarUnderLichun": "乙丑",
+      "pillarUnderNewYear": "甲子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1986,
+      "lichun": "1986-02-04T11:07:00+08:00",
+      "lunarNewYear": "1986-02-09",
+      "gapHours": 108.883,
+      "first": "lichun",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "乙丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1987,
+      "lichun": "1987-02-04T16:51:00+08:00",
+      "lunarNewYear": "1987-01-29",
+      "gapHours": -160.85,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "丁卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1988,
+      "lichun": "1988-02-04T22:42:00+08:00",
+      "lunarNewYear": "1988-02-17",
+      "gapHours": 289.3,
+      "first": "lichun",
+      "pillarUnderLichun": "戊辰",
+      "pillarUnderNewYear": "丁卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1989,
+      "lichun": "1989-02-04T04:27:00+08:00",
+      "lunarNewYear": "1989-02-06",
+      "gapHours": 43.55,
+      "first": "lichun",
+      "pillarUnderLichun": "己巳",
+      "pillarUnderNewYear": "戊辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1990,
+      "lichun": "1990-02-04T10:14:00+08:00",
+      "lunarNewYear": "1990-01-27",
+      "gapHours": -202.233,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己巳",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1991,
+      "lichun": "1991-02-04T16:08:00+08:00",
+      "lunarNewYear": "1991-02-15",
+      "gapHours": 247.867,
+      "first": "lichun",
+      "pillarUnderLichun": "辛未",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1992,
+      "lichun": "1992-02-04T21:48:00+08:00",
+      "lunarNewYear": "1992-02-04",
+      "gapHours": -21.8,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛未",
+      "pillarUnderNewYear": "壬申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1993,
+      "lichun": "1993-02-04T03:37:00+08:00",
+      "lunarNewYear": "1993-01-23",
+      "gapHours": -291.617,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬申",
+      "pillarUnderNewYear": "癸酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1994,
+      "lichun": "1994-02-04T09:30:00+08:00",
+      "lunarNewYear": "1994-02-10",
+      "gapHours": 134.5,
+      "first": "lichun",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "癸酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1995,
+      "lichun": "1995-02-04T15:12:00+08:00",
+      "lunarNewYear": "1995-01-31",
+      "gapHours": -111.2,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "乙亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1996,
+      "lichun": "1996-02-04T21:07:00+08:00",
+      "lunarNewYear": "1996-02-19",
+      "gapHours": 338.883,
+      "first": "lichun",
+      "pillarUnderLichun": "丙子",
+      "pillarUnderNewYear": "乙亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1997,
+      "lichun": "1997-02-04T03:01:00+08:00",
+      "lunarNewYear": "1997-02-07",
+      "gapHours": 68.983,
+      "first": "lichun",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "丙子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1998,
+      "lichun": "1998-02-04T08:56:00+08:00",
+      "lunarNewYear": "1998-01-28",
+      "gapHours": -176.933,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 1999,
+      "lichun": "1999-02-04T14:57:00+08:00",
+      "lunarNewYear": "1999-02-16",
+      "gapHours": 273.05,
+      "first": "lichun",
+      "pillarUnderLichun": "己卯",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2000,
+      "lichun": "2000-02-04T20:40:00+08:00",
+      "lunarNewYear": "2000-02-05",
+      "gapHours": 3.333,
+      "first": "lichun",
+      "pillarUnderLichun": "庚辰",
+      "pillarUnderNewYear": "己卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2001,
+      "lichun": "2001-02-04T02:28:00+08:00",
+      "lunarNewYear": "2001-01-24",
+      "gapHours": -266.467,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚辰",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2002,
+      "lichun": "2002-02-04T08:24:00+08:00",
+      "lunarNewYear": "2002-02-12",
+      "gapHours": 183.6,
+      "first": "lichun",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2003,
+      "lichun": "2003-02-04T14:05:00+08:00",
+      "lunarNewYear": "2003-02-01",
+      "gapHours": -86.083,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "癸未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2004,
+      "lichun": "2004-02-04T19:56:00+08:00",
+      "lunarNewYear": "2004-01-22",
+      "gapHours": -331.933,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸未",
+      "pillarUnderNewYear": "甲申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2005,
+      "lichun": "2005-02-04T01:43:00+08:00",
+      "lunarNewYear": "2005-02-09",
+      "gapHours": 118.283,
+      "first": "lichun",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "甲申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2006,
+      "lichun": "2006-02-04T07:27:00+08:00",
+      "lunarNewYear": "2006-01-29",
+      "gapHours": -151.45,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "丙戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2007,
+      "lichun": "2007-02-04T13:18:00+08:00",
+      "lunarNewYear": "2007-02-18",
+      "gapHours": 322.7,
+      "first": "lichun",
+      "pillarUnderLichun": "丁亥",
+      "pillarUnderNewYear": "丙戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2008,
+      "lichun": "2008-02-04T19:00:00+08:00",
+      "lunarNewYear": "2008-02-07",
+      "gapHours": 53,
+      "first": "lichun",
+      "pillarUnderLichun": "戊子",
+      "pillarUnderNewYear": "丁亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2009,
+      "lichun": "2009-02-04T00:49:00+08:00",
+      "lunarNewYear": "2009-01-26",
+      "gapHours": -216.817,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊子",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2010,
+      "lichun": "2010-02-04T06:47:00+08:00",
+      "lunarNewYear": "2010-02-14",
+      "gapHours": 233.217,
+      "first": "lichun",
+      "pillarUnderLichun": "庚寅",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2011,
+      "lichun": "2011-02-04T12:32:00+08:00",
+      "lunarNewYear": "2011-02-03",
+      "gapHours": -36.533,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚寅",
+      "pillarUnderNewYear": "辛卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2012,
+      "lichun": "2012-02-04T18:22:00+08:00",
+      "lunarNewYear": "2012-01-23",
+      "gapHours": -306.367,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛卯",
+      "pillarUnderNewYear": "壬辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2013,
+      "lichun": "2013-02-04T00:13:00+08:00",
+      "lunarNewYear": "2013-02-10",
+      "gapHours": 143.783,
+      "first": "lichun",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "壬辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2014,
+      "lichun": "2014-02-04T06:03:00+08:00",
+      "lunarNewYear": "2014-01-31",
+      "gapHours": -102.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "甲午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2015,
+      "lichun": "2015-02-04T11:58:00+08:00",
+      "lunarNewYear": "2015-02-19",
+      "gapHours": 348.033,
+      "first": "lichun",
+      "pillarUnderLichun": "乙未",
+      "pillarUnderNewYear": "甲午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2016,
+      "lichun": "2016-02-04T17:46:00+08:00",
+      "lunarNewYear": "2016-02-08",
+      "gapHours": 78.233,
+      "first": "lichun",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "乙未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2017,
+      "lichun": "2017-02-03T23:34:00+08:00",
+      "lunarNewYear": "2017-01-28",
+      "gapHours": -167.567,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2018,
+      "lichun": "2018-02-04T05:28:00+08:00",
+      "lunarNewYear": "2018-02-16",
+      "gapHours": 282.533,
+      "first": "lichun",
+      "pillarUnderLichun": "戊戌",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2019,
+      "lichun": "2019-02-04T11:14:00+08:00",
+      "lunarNewYear": "2019-02-05",
+      "gapHours": 12.767,
+      "first": "lichun",
+      "pillarUnderLichun": "己亥",
+      "pillarUnderNewYear": "戊戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2020,
+      "lichun": "2020-02-04T17:03:00+08:00",
+      "lunarNewYear": "2020-01-25",
+      "gapHours": -257.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己亥",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2021,
+      "lichun": "2021-02-03T22:58:00+08:00",
+      "lunarNewYear": "2021-02-12",
+      "gapHours": 193.033,
+      "first": "lichun",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2022,
+      "lichun": "2022-02-04T04:50:00+08:00",
+      "lunarNewYear": "2022-02-01",
+      "gapHours": -76.833,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "壬寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2023,
+      "lichun": "2023-02-04T10:42:00+08:00",
+      "lunarNewYear": "2023-01-22",
+      "gapHours": -322.7,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬寅",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2024,
+      "lichun": "2024-02-04T16:27:00+08:00",
+      "lunarNewYear": "2024-02-10",
+      "gapHours": 127.55,
+      "first": "lichun",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2025,
+      "lichun": "2025-02-03T22:10:00+08:00",
+      "lunarNewYear": "2025-01-29",
+      "gapHours": -142.167,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2026,
+      "lichun": "2026-02-04T04:02:00+08:00",
+      "lunarNewYear": "2026-02-17",
+      "gapHours": 307.967,
+      "first": "lichun",
+      "pillarUnderLichun": "丙午",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2027,
+      "lichun": "2027-02-04T09:46:00+08:00",
+      "lunarNewYear": "2027-02-06",
+      "gapHours": 38.233,
+      "first": "lichun",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "丙午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2028,
+      "lichun": "2028-02-04T15:31:00+08:00",
+      "lunarNewYear": "2028-01-26",
+      "gapHours": -231.517,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2029,
+      "lichun": "2029-02-03T21:20:00+08:00",
+      "lunarNewYear": "2029-02-13",
+      "gapHours": 218.667,
+      "first": "lichun",
+      "pillarUnderLichun": "己酉",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2030,
+      "lichun": "2030-02-04T03:08:00+08:00",
+      "lunarNewYear": "2030-02-03",
+      "gapHours": -27.133,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己酉",
+      "pillarUnderNewYear": "庚戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2031,
+      "lichun": "2031-02-04T08:58:00+08:00",
+      "lunarNewYear": "2031-01-23",
+      "gapHours": -296.967,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚戌",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2032,
+      "lichun": "2032-02-04T14:48:00+08:00",
+      "lunarNewYear": "2032-02-11",
+      "gapHours": 153.2,
+      "first": "lichun",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2033,
+      "lichun": "2033-02-03T20:41:00+08:00",
+      "lunarNewYear": "2033-01-31",
+      "gapHours": -92.683,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "癸丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2034,
+      "lichun": "2034-02-04T02:41:00+08:00",
+      "lunarNewYear": "2034-02-19",
+      "gapHours": 357.317,
+      "first": "lichun",
+      "pillarUnderLichun": "甲寅",
+      "pillarUnderNewYear": "癸丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2035,
+      "lichun": "2035-02-04T08:31:00+08:00",
+      "lunarNewYear": "2035-02-08",
+      "gapHours": 87.483,
+      "first": "lichun",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2036,
+      "lichun": "2036-02-04T14:19:00+08:00",
+      "lunarNewYear": "2036-01-28",
+      "gapHours": -182.317,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2037,
+      "lichun": "2037-02-03T20:11:00+08:00",
+      "lunarNewYear": "2037-02-15",
+      "gapHours": 267.817,
+      "first": "lichun",
+      "pillarUnderLichun": "丁巳",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2038,
+      "lichun": "2038-02-04T02:03:00+08:00",
+      "lunarNewYear": "2038-02-04",
+      "gapHours": -2.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁巳",
+      "pillarUnderNewYear": "戊午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2039,
+      "lichun": "2039-02-04T07:52:00+08:00",
+      "lunarNewYear": "2039-01-24",
+      "gapHours": -271.867,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2040,
+      "lichun": "2040-02-04T13:39:00+08:00",
+      "lunarNewYear": "2040-02-12",
+      "gapHours": 178.35,
+      "first": "lichun",
+      "pillarUnderLichun": "庚申",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2041,
+      "lichun": "2041-02-03T19:25:00+08:00",
+      "lunarNewYear": "2041-02-01",
+      "gapHours": -67.417,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚申",
+      "pillarUnderNewYear": "辛酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2042,
+      "lichun": "2042-02-04T01:12:00+08:00",
+      "lunarNewYear": "2042-01-22",
+      "gapHours": -313.2,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛酉",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2043,
+      "lichun": "2043-02-04T06:58:00+08:00",
+      "lunarNewYear": "2043-02-10",
+      "gapHours": 137.033,
+      "first": "lichun",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "壬戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2044,
+      "lichun": "2044-02-04T12:44:00+08:00",
+      "lunarNewYear": "2044-01-30",
+      "gapHours": -132.733,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸亥",
+      "pillarUnderNewYear": "甲子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2045,
+      "lichun": "2045-02-03T18:36:00+08:00",
+      "lunarNewYear": "2045-02-17",
+      "gapHours": 317.4,
+      "first": "lichun",
+      "pillarUnderLichun": "乙丑",
+      "pillarUnderNewYear": "甲子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2046,
+      "lichun": "2046-02-04T00:31:00+08:00",
+      "lunarNewYear": "2046-02-06",
+      "gapHours": 47.483,
+      "first": "lichun",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "乙丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2047,
+      "lichun": "2047-02-04T06:18:00+08:00",
+      "lunarNewYear": "2047-01-26",
+      "gapHours": -222.3,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙寅",
+      "pillarUnderNewYear": "丁卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2048,
+      "lichun": "2048-02-04T12:04:00+08:00",
+      "lunarNewYear": "2048-02-14",
+      "gapHours": 227.933,
+      "first": "lichun",
+      "pillarUnderLichun": "戊辰",
+      "pillarUnderNewYear": "丁卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2049,
+      "lichun": "2049-02-03T17:53:00+08:00",
+      "lunarNewYear": "2049-02-02",
+      "gapHours": -41.883,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊辰",
+      "pillarUnderNewYear": "己巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2050,
+      "lichun": "2050-02-03T23:43:00+08:00",
+      "lunarNewYear": "2050-01-23",
+      "gapHours": -287.717,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己巳",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2051,
+      "lichun": "2051-02-04T05:36:00+08:00",
+      "lunarNewYear": "2051-02-11",
+      "gapHours": 162.4,
+      "first": "lichun",
+      "pillarUnderLichun": "辛未",
+      "pillarUnderNewYear": "庚午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2052,
+      "lichun": "2052-02-04T11:23:00+08:00",
+      "lunarNewYear": "2052-02-01",
+      "gapHours": -83.383,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛未",
+      "pillarUnderNewYear": "壬申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2053,
+      "lichun": "2053-02-03T17:13:00+08:00",
+      "lunarNewYear": "2053-02-19",
+      "gapHours": 366.783,
+      "first": "lichun",
+      "pillarUnderLichun": "癸酉",
+      "pillarUnderNewYear": "壬申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2054,
+      "lichun": "2054-02-03T23:08:00+08:00",
+      "lunarNewYear": "2054-02-08",
+      "gapHours": 96.867,
+      "first": "lichun",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "癸酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2055,
+      "lichun": "2055-02-04T04:55:00+08:00",
+      "lunarNewYear": "2055-01-28",
+      "gapHours": -172.917,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲戌",
+      "pillarUnderNewYear": "乙亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2056,
+      "lichun": "2056-02-04T10:47:00+08:00",
+      "lunarNewYear": "2056-02-15",
+      "gapHours": 253.217,
+      "first": "lichun",
+      "pillarUnderLichun": "丙子",
+      "pillarUnderNewYear": "乙亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2057,
+      "lichun": "2057-02-03T16:42:00+08:00",
+      "lunarNewYear": "2057-02-04",
+      "gapHours": 7.3,
+      "first": "lichun",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "丙子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2058,
+      "lichun": "2058-02-03T22:34:00+08:00",
+      "lunarNewYear": "2058-01-24",
+      "gapHours": -262.567,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁丑",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2059,
+      "lichun": "2059-02-04T04:24:00+08:00",
+      "lunarNewYear": "2059-02-12",
+      "gapHours": 187.6,
+      "first": "lichun",
+      "pillarUnderLichun": "己卯",
+      "pillarUnderNewYear": "戊寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2060,
+      "lichun": "2060-02-04T10:08:00+08:00",
+      "lunarNewYear": "2060-02-02",
+      "gapHours": -58.133,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己卯",
+      "pillarUnderNewYear": "庚辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2061,
+      "lichun": "2061-02-03T15:53:00+08:00",
+      "lunarNewYear": "2061-01-21",
+      "gapHours": -327.883,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚辰",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2062,
+      "lichun": "2062-02-03T21:47:00+08:00",
+      "lunarNewYear": "2062-02-09",
+      "gapHours": 122.217,
+      "first": "lichun",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "辛巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2063,
+      "lichun": "2063-02-04T03:31:00+08:00",
+      "lunarNewYear": "2063-01-29",
+      "gapHours": -147.517,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬午",
+      "pillarUnderNewYear": "癸未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2064,
+      "lichun": "2064-02-04T09:14:00+08:00",
+      "lunarNewYear": "2064-02-17",
+      "gapHours": 302.767,
+      "first": "lichun",
+      "pillarUnderLichun": "甲申",
+      "pillarUnderNewYear": "癸未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2065,
+      "lichun": "2065-02-03T15:03:00+08:00",
+      "lunarNewYear": "2065-02-05",
+      "gapHours": 32.95,
+      "first": "lichun",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "甲申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2066,
+      "lichun": "2066-02-03T20:49:00+08:00",
+      "lunarNewYear": "2066-01-26",
+      "gapHours": -212.817,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙酉",
+      "pillarUnderNewYear": "丙戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2067,
+      "lichun": "2067-02-04T02:37:00+08:00",
+      "lunarNewYear": "2067-02-14",
+      "gapHours": 237.383,
+      "first": "lichun",
+      "pillarUnderLichun": "丁亥",
+      "pillarUnderNewYear": "丙戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2068,
+      "lichun": "2068-02-04T08:29:00+08:00",
+      "lunarNewYear": "2068-02-03",
+      "gapHours": -32.483,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁亥",
+      "pillarUnderNewYear": "戊子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2069,
+      "lichun": "2069-02-03T14:20:00+08:00",
+      "lunarNewYear": "2069-01-23",
+      "gapHours": -278.333,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊子",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2070,
+      "lichun": "2070-02-03T20:21:00+08:00",
+      "lunarNewYear": "2070-02-11",
+      "gapHours": 171.65,
+      "first": "lichun",
+      "pillarUnderLichun": "庚寅",
+      "pillarUnderNewYear": "己丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2071,
+      "lichun": "2071-02-04T02:10:00+08:00",
+      "lunarNewYear": "2071-01-31",
+      "gapHours": -98.167,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "庚寅",
+      "pillarUnderNewYear": "辛卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2072,
+      "lichun": "2072-02-04T07:57:00+08:00",
+      "lunarNewYear": "2072-02-19",
+      "gapHours": 352.05,
+      "first": "lichun",
+      "pillarUnderLichun": "壬辰",
+      "pillarUnderNewYear": "辛卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2073,
+      "lichun": "2073-02-03T13:52:00+08:00",
+      "lunarNewYear": "2073-02-07",
+      "gapHours": 82.133,
+      "first": "lichun",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "壬辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2074,
+      "lichun": "2074-02-03T19:41:00+08:00",
+      "lunarNewYear": "2074-01-27",
+      "gapHours": -187.683,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "癸巳",
+      "pillarUnderNewYear": "甲午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2075,
+      "lichun": "2075-02-04T01:30:00+08:00",
+      "lunarNewYear": "2075-02-15",
+      "gapHours": 262.5,
+      "first": "lichun",
+      "pillarUnderLichun": "乙未",
+      "pillarUnderNewYear": "甲午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2076,
+      "lichun": "2076-02-04T07:19:00+08:00",
+      "lunarNewYear": "2076-02-05",
+      "gapHours": 16.683,
+      "first": "lichun",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "乙未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2077,
+      "lichun": "2077-02-03T13:03:00+08:00",
+      "lunarNewYear": "2077-01-24",
+      "gapHours": -253.05,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙申",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2078,
+      "lichun": "2078-02-03T18:57:00+08:00",
+      "lunarNewYear": "2078-02-12",
+      "gapHours": 197.05,
+      "first": "lichun",
+      "pillarUnderLichun": "戊戌",
+      "pillarUnderNewYear": "丁酉",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2079,
+      "lichun": "2079-02-04T00:43:00+08:00",
+      "lunarNewYear": "2079-02-02",
+      "gapHours": -48.717,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊戌",
+      "pillarUnderNewYear": "己亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2080,
+      "lichun": "2080-02-04T06:27:00+08:00",
+      "lunarNewYear": "2080-01-22",
+      "gapHours": -318.45,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己亥",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2081,
+      "lichun": "2081-02-03T12:25:00+08:00",
+      "lunarNewYear": "2081-02-09",
+      "gapHours": 131.583,
+      "first": "lichun",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "庚子",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2082,
+      "lichun": "2082-02-03T18:12:00+08:00",
+      "lunarNewYear": "2082-01-29",
+      "gapHours": -138.2,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "辛丑",
+      "pillarUnderNewYear": "壬寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2083,
+      "lichun": "2083-02-03T23:58:00+08:00",
+      "lunarNewYear": "2083-02-17",
+      "gapHours": 312.033,
+      "first": "lichun",
+      "pillarUnderLichun": "癸卯",
+      "pillarUnderNewYear": "壬寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2084,
+      "lichun": "2084-02-04T05:46:00+08:00",
+      "lunarNewYear": "2084-02-06",
+      "gapHours": 42.233,
+      "first": "lichun",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "癸卯",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2085,
+      "lichun": "2085-02-03T11:29:00+08:00",
+      "lunarNewYear": "2085-01-26",
+      "gapHours": -203.483,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "甲辰",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2086,
+      "lichun": "2086-02-03T17:26:00+08:00",
+      "lunarNewYear": "2086-02-14",
+      "gapHours": 246.567,
+      "first": "lichun",
+      "pillarUnderLichun": "丙午",
+      "pillarUnderNewYear": "乙巳",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2087,
+      "lichun": "2087-02-03T23:15:00+08:00",
+      "lunarNewYear": "2087-02-03",
+      "gapHours": -23.25,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丙午",
+      "pillarUnderNewYear": "丁未",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2088,
+      "lichun": "2088-02-04T04:58:00+08:00",
+      "lunarNewYear": "2088-01-24",
+      "gapHours": -268.967,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁未",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2089,
+      "lichun": "2089-02-03T10:54:00+08:00",
+      "lunarNewYear": "2089-02-10",
+      "gapHours": 157.1,
+      "first": "lichun",
+      "pillarUnderLichun": "己酉",
+      "pillarUnderNewYear": "戊申",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2090,
+      "lichun": "2090-02-03T16:42:00+08:00",
+      "lunarNewYear": "2090-01-30",
+      "gapHours": -112.7,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "己酉",
+      "pillarUnderNewYear": "庚戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2091,
+      "lichun": "2091-02-03T22:30:00+08:00",
+      "lunarNewYear": "2091-02-18",
+      "gapHours": 337.5,
+      "first": "lichun",
+      "pillarUnderLichun": "辛亥",
+      "pillarUnderNewYear": "庚戌",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2092,
+      "lichun": "2092-02-04T04:28:00+08:00",
+      "lunarNewYear": "2092-02-07",
+      "gapHours": 67.533,
+      "first": "lichun",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "辛亥",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2093,
+      "lichun": "2093-02-03T10:18:00+08:00",
+      "lunarNewYear": "2093-01-27",
+      "gapHours": -178.3,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "壬子",
+      "pillarUnderNewYear": "癸丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2094,
+      "lichun": "2094-02-03T16:17:00+08:00",
+      "lunarNewYear": "2094-02-15",
+      "gapHours": 271.717,
+      "first": "lichun",
+      "pillarUnderLichun": "甲寅",
+      "pillarUnderNewYear": "癸丑",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2095,
+      "lichun": "2095-02-03T22:07:00+08:00",
+      "lunarNewYear": "2095-02-05",
+      "gapHours": 25.883,
+      "first": "lichun",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "甲寅",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2096,
+      "lichun": "2096-02-04T03:46:00+08:00",
+      "lunarNewYear": "2096-01-25",
+      "gapHours": -243.767,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "乙卯",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2097,
+      "lichun": "2097-02-03T09:41:00+08:00",
+      "lunarNewYear": "2097-02-12",
+      "gapHours": 206.317,
+      "first": "lichun",
+      "pillarUnderLichun": "丁巳",
+      "pillarUnderNewYear": "丙辰",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2098,
+      "lichun": "2098-02-03T15:29:00+08:00",
+      "lunarNewYear": "2098-02-01",
+      "gapHours": -63.483,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "丁巳",
+      "pillarUnderNewYear": "戊午",
+      "stemPolarityFlips": true
+    },
+    {
+      "year": 2099,
+      "lichun": "2099-02-03T21:09:00+08:00",
+      "lunarNewYear": "2099-01-21",
+      "gapHours": -333.15,
+      "first": "lunarNewYear",
+      "pillarUnderLichun": "戊午",
+      "pillarUnderNewYear": "己未",
+      "stemPolarityFlips": true
+    }
+  ]
+}

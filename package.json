@@ -1,0 +1,65 @@
+{
+  "name": "@bazipattern/bazi-mcp",
+  "version": "0.1.0",
+  "description": "Deterministic BaZi / Four Pillars MCP server with true solar time, historical DST and 1901-2099 boundary data. No API key, no network calls.",
+  "type": "module",
+  "mcpName": "io.github.DerrickZhangDev/bazi-mcp",
+  "bin": {
+    "bazi-mcp": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "engine",
+    "vendor",
+    "lib",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync-engine.mjs",
+    "test": "npm run test:vectors && npm run test:engine && npm run test:protocol",
+    "test:vectors": "node --test test/vectors.test.mjs",
+    "test:engine": "node test/engine-selftest.mts",
+    "test:protocol": "node --test test/protocol.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "bazi",
+    "four-pillars",
+    "ba zi",
+    "saju",
+    "four pillars of destiny",
+    "true solar time",
+    "chinese calendar",
+    "lichun",
+    "daylight saving",
+    "deterministic"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DerrickZhangDev/bazi-mcp.git"
+  },
+  "homepage": "https://bazipattern.com/methodology",
+  "bugs": {
+    "url": "https://github.com/DerrickZhangDev/bazi-mcp/issues"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
