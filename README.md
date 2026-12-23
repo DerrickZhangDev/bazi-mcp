@@ -4,7 +4,7 @@ Deterministic BaZi (Four Pillars / 八字 / 사주 / 四柱推命) calculation a
 
 **No API key. No network calls. No AI interpretation.** Every result is computed locally from a birth time and place, and carries the engine version, rule-set ID and a `sourceUrl` pointing to the human-readable calculation page on [bazipattern.com](https://bazipattern.com/methodology).
 
-Requires **Node >= 22.18** (native TypeScript type stripping; no build step).
+Requires **Node >= 20.9**. The published package ships compiled JavaScript in `dist/`, built from source with `npm run build`; no TypeScript runtime is needed on the user's machine.
 
 ## Install
 
@@ -71,7 +71,8 @@ The true-solar-time layer is also published standalone as [bazi-solar-time](http
 
 ```bash
 npm test        # 17 true-solar tests (12 vectors + 5 invariants) + 169 engine cases + 12 MCP protocol tests
-npm run smoke   # provenance hashes + stdio worked example
+npm run build   # compile src/engine/lib to dist/ (also runs automatically on npm pack / publish)
+npm run smoke   # provenance hashes + built stdio worked example
 npm run typecheck
 ```
 

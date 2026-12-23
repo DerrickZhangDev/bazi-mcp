@@ -5,29 +5,27 @@
   "type": "module",
   "mcpName": "io.github.DerrickZhangDev/bazi-mcp",
   "bin": {
-    "bazi-mcp": "./src/index.ts"
+    "bazi-mcp": "./dist/src/index.js"
   },
-  "main": "./src/index.ts",
+  "main": "./dist/src/index.js",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./dist/src/index.js"
   },
   "files": [
-    "src",
-    "engine",
-    "vendor",
-    "lib",
-    "data",
+    "dist",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
     "sync": "node scripts/sync-engine.mjs",
     "test": "npm run test:vectors && npm run test:engine && npm run test:protocol",
     "test:vectors": "node --test test/vectors.test.mjs",
     "test:engine": "node test/engine-selftest.mts",
     "test:protocol": "node --test test/protocol.test.mjs",
     "typecheck": "tsc --noEmit",
-    "smoke": "node scripts/smoke.mjs"
+    "smoke": "npm run build && node scripts/smoke.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3"
@@ -60,6 +58,6 @@
     "url": "https://github.com/DerrickZhangDev/bazi-mcp/issues"
   },
   "engines": {
-    "node": ">=22.18"
+    "node": ">=20.9.0"
   }
 }

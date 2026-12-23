@@ -2,7 +2,8 @@
 /**
  * Fast pre-publish smoke:
  *  1. Verify every synced file against data/sync-manifest.json (incl. lunar.js sha256).
- *  2. Start the stdio server and assert the worked example chart.
+ *  2. Start the built stdio server (dist/src/index.js — the exact shipped artifact)
+ *     and assert the worked example chart.
  */
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -21,7 +22,7 @@ for (const entry of manifest.files) {
 }
 console.log(`provenance: ${manifest.files.length} files match ${manifest.sourceCommit.slice(0, 7)}`);
 
-const child = spawn(process.execPath, ['src/index.ts'], { cwd: ROOT, stdio: ['pipe', 'pipe', 'pipe'] });
+const child = spawn(process.execPath, ['dist/src/index.js'], { cwd: ROOT, stdio: ['pipe', 'pipe', 'pipe'] });
 let nextId = 1;
 const pending = new Map();
 const stderr = [];
