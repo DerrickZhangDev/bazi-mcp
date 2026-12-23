@@ -1,0 +1,4 @@
+# Keep synced bytes identical to the production repository on Windows.
+# lunar-javascript@1.7.7 is sha256-registered: never apply newline conversion.
+* text=auto eol=lf
+vendor/lunar-javascript/lunar.js -text
