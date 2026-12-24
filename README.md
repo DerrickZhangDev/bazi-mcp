@@ -4,7 +4,7 @@ Deterministic BaZi (Four Pillars / 八字 / 사주 / 四柱推命) calculation a
 
 **No API key. No network calls. No AI interpretation.** Every result is computed locally from a birth time and place, and carries the engine version, rule-set ID and a `sourceUrl` pointing to the human-readable calculation page on [bazipattern.com](https://bazipattern.com/methodology).
 
-Requires **Node >= 20.9**. The published package ships compiled JavaScript in `dist/`, built from source with `npm run build`; no TypeScript runtime is needed on the user's machine.
+Requires **Node >= 20.9**. The release tarball ships compiled JavaScript in `dist/`, built from source with `npm run build`; no TypeScript runtime or build step is needed on the user's machine.
 
 ## Install
 
@@ -13,7 +13,7 @@ Requires **Node >= 20.9**. The published package ships compiled JavaScript in `d
   "mcpServers": {
     "bazi": {
       "command": "npx",
-      "args": ["-y", "@bazipattern/bazi-mcp"]
+      "args": ["-y", "https://github.com/DerrickZhangDev/bazi-mcp/releases/download/v0.1.0/bazipattern-bazi-mcp-0.1.0.tgz"]
     }
   }
 }
